@@ -1,10 +1,22 @@
-# AMIT KUMAR
 
-**BCA Graduate | Aspiring Data Analyst | MIS Reporting & Business Intelligence**
+<h1 align="center">AMIT KUMAR</h1>
 
-Kolkata, West Bengal, India
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Arial&weight=600&size=22&duration=2500&pause=1000&color=007ACC&center=true&vCenter=true&width=850&lines=BCA+Graduate;Aspiring+Data+Analyst;MIS+Reporting+%26+Business+Intelligence;Excel+%7C+SQL+%7C+Python+%7C+Power+BI"
+    alt="Typing SVG"
+  />
+</p>
 
-[GitHub](https://github.com/amitk20040-hub) | [Email]:-[amitk20040@gmail.com] | [LinkedIn](https://www.linkedin.com/in/amit-kumar-8711b92b6/)
+<p align="center">
+  Kolkata, West Bengal, India
+</p>
+
+<p align="center">
+  <a href="https://github.com/amitk20040-hub">GitHub</a> |
+  <a href="mailto:amitk20040@gmail.com">Email</a> |
+  <a href="https://www.linkedin.com/in/amit-kumar-8711b92b6/">LinkedIn</a>
+</p>
 
 ---
 
@@ -22,13 +34,13 @@ Currently, I am focused on strengthening my data analytics skills, developing pr
 
 ## Technical Skills
 
-**Microsoft Excel:** Pivot Tables, XLOOKUP, VLOOKUP, SUMIFS, COUNTIFS, Conditional Formatting and Data Cleaning.
+**Microsoft Excel:** Pivot Tables, XLOOKUP, VLOOKUP, SUMIFS, COUNTIFS, IF, Conditional Formatting, Data Cleaning and Data Analysis.
 
 **SQL:** SELECT, WHERE, ORDER BY, GROUP BY, Aggregate Functions, JOINs and Subqueries.
 
 **Python:** Core Python, Variables, Data Types, Operators, Conditional Statements, Loops, Functions, Lists, Tuples, Sets and Dictionaries.
 
-**Power BI:** Power Query, Data Transformation, Data Modelling, Basic DAX and Interactive Dashboards.
+**Power BI:** Power Query, Data Transformation, Data Modelling, Basic DAX, Interactive Dashboards and Data Visualisation.
 
 **AWS Cloud Computing:** IAM, EC2, VPC, EBS, S3, RDS, CloudFront, Auto Scaling and SNS.
 
@@ -39,6 +51,7 @@ Currently, I am focused on strengthening my data analytics skills, developing pr
 ## Featured Projects
 
 ### 1. Sales Performance Analysis & MIS Dashboard
+
 **Technologies:** Excel, Power Query, SQL, Power BI
 
 - Cleaned and consolidated sales datasets using Power Query.
@@ -47,6 +60,7 @@ Currently, I am focused on strengthening my data analytics skills, developing pr
 - Created interactive Power BI dashboards to track business KPIs.
 
 ### 2. Inventory & Supplier Performance Analysis
+
 **Technologies:** Excel, SQL, Python, Power BI
 
 - Analysed inventory and order data to monitor stock levels and supplier performance.
@@ -55,6 +69,7 @@ Currently, I am focused on strengthening my data analytics skills, developing pr
 - Created Power BI dashboards to monitor inventory and supplier KPIs.
 
 ### 3. HR Analytics & Employee Attrition Analysis
+
 **Technologies:** Excel, SQL, Power BI
 
 - Analysed employee datasets to identify workforce trends and attrition patterns.
@@ -112,12 +127,27 @@ Sushila Educational Institute, Madhubani, Bihar
 
 ---
 
+## GitHub Statistics
+
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=amitk20040-hub&show_icons=true&theme=default&hide_border=true"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=amitk20040-hub&layout=compact&theme=default&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
+---
+
 ## Connect With Me
 
 I am interested in learning, collaborating on practical projects and exploring opportunities in Data Analytics and Business Intelligence.
 
-**Email:** amitk20040@gmail.com
-
-**GitHub:** https://github.com/amitk20040-hub
-
-**LinkedIn:** https://www.linkedin.com/in/amit-kumar-8711b92b6/
+- **Email:** amitk20040@gmail.com
+- **GitHub:** https://github.com/amitk20040-hub
+- **LinkedIn:** https://www.linkedin.com/in/amit-kumar-8711b92b6/
